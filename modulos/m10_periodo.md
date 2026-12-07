@@ -726,8 +726,6 @@ Convenciones:
 - Deben respetarse las restricciones de traslape.
 - Inscripciones consulta su vigencia antes de confirmar trámites.
 
-El nombre del estado de disponibilidad debe unificarse entre el diagrama de clases y el diagrama de estados.
-
 ## 7.4. Entidad TipoExamen
 
 **Descripción:** catálogo externo utilizado para clasificar las ventanas de captura.
