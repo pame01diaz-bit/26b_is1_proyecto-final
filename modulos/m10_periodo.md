@@ -535,12 +535,12 @@ El diagrama actual de VentanaInscripcion utiliza los estados:
 | Estado | Descripción |
 |---|---|
 | PROGRAMADA | La ventana se encuentra configurada, pero todavía no inicia |
-| ABIERTA | La ventana permite realizar inscripciones durante el intervalo habilitado |
+| HABILITADA | La ventana permite realizar inscripciones durante el intervalo habilitado |
 | CERRADA | Concluyó el periodo de inscripción |
 
 La transición representada es:
 
-PROGRAMADA → ABIERTA → CERRADA
+PROGRAMADA → HABILITADA → CERRADA
 
 **Código fuente:**
 
@@ -549,10 +549,6 @@ PROGRAMADA → ABIERTA → CERRADA
 **Diagrama:**
 
 ![Estados de VentanaInscripcion](../docs/architecture/diagrams/nivel-1-modulos/n1_m10_periodo_des_02.png)
-
-**Observación de consistencia:** el diagrama de clases emplea el catálogo EstadoVentana con el valor HABILITADA, mientras que el diagrama de estados de inscripción utiliza ABIERTA.
-
-Estos nombres deben unificarse en los diagramas correspondientes antes de considerar ambos modelos completamente consistentes.
 
 ---
 
@@ -793,8 +789,6 @@ El diagrama de clases define:
 | PROGRAMADA | Ventana configurada que aún no inicia |
 | HABILITADA | Ventana dentro del intervalo autorizado |
 | CERRADA | Ventana cuyo plazo concluyó |
-
-**Nota de consistencia:** el diagrama de estados de VentanaInscripcion utiliza ABIERTA en lugar de HABILITADA. Se requiere acordar un único nombre y actualizar el diagrama correspondiente.
 
 ## 8.4. Catálogo ModalidadInscripcion
 
